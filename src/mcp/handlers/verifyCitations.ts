@@ -25,12 +25,7 @@ import { lookupCase } from "../../store/lookup";
 import type { ToolContext } from "../registry";
 
 type Verdict =
-  | "CONFIRMÉE"
-  | "DISCORDANTE"
-  | "INTROUVABLE"
-  | "NON CONSTRUCTIBLE"
-  | "ILLISIBLE"
-  | "INDÉTERMINÉE";
+  "CONFIRMÉE" | "DISCORDANTE" | "INTROUVABLE" | "NON CONSTRUCTIBLE" | "ILLISIBLE" | "INDÉTERMINÉE";
 
 function citationAssainie(brut: string): string {
   const uneLigne = brut.replace(/\s+/g, " ").trim();
